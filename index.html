@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <img src="/logo_udec.png">
+    <title>SICHARLAS</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body>
+    <header class="encabezadoClass" id="encabezadoID">
+        <h1>SICHARLAS</h1>
+    </header>
+    <nav class="navClass" id="navID">
+        <ul class="links">
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="/Pages/listado.html">Listado</a></li>
+            <li><a href="/Pages/charlas.html">Charlas</a></li>
+            <li><a href="#sec4">Programación</a></li>
+        </ul>
+    </nav>
+    <main class="mainClass" id="mainID">
+        <section>
+            <form id="formularioID">
+                <label for="userNombre">Nombre:</label>
+                <input type="text" id="userNombre"><br><br>
+                <label for="userNumCuenta">Número de Cuenta:</label>
+                <input type="number" id="userNumCuenta"><br><br>
+                <label for="userCharla">Nombre de la Charla:</label>
+                <select id="userCharla">
+                    <option selected>-- Selecciona una charla --</option>
+                    <option value="React JS">React JS</option>
+                    <option value="Node JS">Node JS</option>
+                    <option value="Vue JS">Vue JS</option>
+                    <option value="Angular JS">Angular JS</option>
+                </select><br><br>
+                <label for="userCupoMax">Cupo Máximo:</label>
+                <input type="number" id="userCupoMax"><br><br>
+                <button type="reset">Cancelar</button>
+                <button type="submit">Registrar</button>
+            </form>
+        </section>
+    </main>
+    <script src="/JS/elementos.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+#encabezadoID {
+    background: white;
+}
+
+#encabezadoID h1 {
+    color: black;
+}
+
+#navID {
+    background:salmon;
+    height: 45px;
+}
+
+#navID ul li {
+    margin-right: 50px;
+    float: left;
+}
+
+#navID ul a  {
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+a:hover {
+    background: white;
+}
+
+.mainClass {
+    padding-top: 50px;
+    width: 100%;
+    background: beige;
+    margin: auto;
+    height: 800px;
+    text-align: center;
+}
+
+.mainClass #sec1 {
+    width: 50%;
+    margin: auto;
+    background: #adf1c6;
+    height: 250px;
+    border-radius: 15px;
+}
+
+.divClass {
+    padding: 30px;
+    color:chocolate;
+}
+
+.mainClass #sec2 {
+    width: 50%;
+    margin: auto;
+    background: #adf1c6;
+    height: 250px;
+    border-radius: 15px;
+}
+
+img {
+    clip-path: circle(50%);
+    width: 100px;
+}
+
+.tablaDatos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #f9f9f9;
+}
+
+.tablaDatos th, .tabla-datos td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.tablaDatos th {
+    background-color: #004a99; /* Color institucional udec */
+    color: white;
+}
+
+.tablaDatos tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
